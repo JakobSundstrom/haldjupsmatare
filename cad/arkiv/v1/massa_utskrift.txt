@@ -1,0 +1,39 @@
+lod_topp.stl: volym 103.1 cm3, massa solid 131 g, uppskattning (5 väggar/15% infill) 101 g
+lod_kropp.stl: volym 188.5 cm3, massa solid 239 g, uppskattning (5 väggar/15% infill) 239 g
+lod_botten.stl: volym 137.2 cm3, massa solid 174 g, uppskattning (5 väggar/15% infill) 134 g
+lod_fjaderben.stl: volym 3.3 cm3, massa solid 4 g, uppskattning (5 väggar/15% infill) 4 g
+Utskrivet PETG ≈ 474 g, TPU-ben 6 st ≈ 23 g, sensorer/hårdvara ≈ 172 g
+Yttre volym (kapsling) 1334 cm3; med skidor och ben undanträngs ≈ 1390 cm3 vatten = 1390 g flytkraft
+Hålrum totalt 946 cm3 (varav kabelrörets hål ≈ 43 cm3), givare tar ≈ 40 cm3
+Ballastblandning (stålkulor 62 vol-% + epoxi) ≈ 5.30 g/cm3
+
+Ballasthöjd h (mm över sensorytan) -> total massa:
+  h=  0: total   1725 g  (stålkulor     0 g, epoxi 1056 g =  918 cm3)   netto i vatten    335 g
+  h= 20: total   1807 g  (stålkulor    96 g, epoxi 1042 g =  906 cm3)   netto i vatten    417 g
+  h= 40: total   2193 g  (stålkulor   549 g, epoxi  975 g =  848 cm3)   netto i vatten    803 g
+  h= 60: total   2594 g  (stålkulor  1018 g, epoxi  907 g =  788 cm3)   netto i vatten   1204 g
+  h= 80: total   2968 g  (stålkulor  1457 g, epoxi  842 g =  733 cm3)   netto i vatten   1578 g
+  h=100: total   3342 g  (stålkulor  1895 g, epoxi  778 g =  677 cm3)   netto i vatten   1952 g
+  h=120: total   3717 g  (stålkulor  2333 g, epoxi  714 g =  621 cm3)   netto i vatten   2327 g
+  h=140: total   4091 g  (stålkulor  2772 g, epoxi  650 g =  565 cm3)   netto i vatten   2701 g
+  h=160: total   4465 g  (stålkulor  3210 g, epoxi  586 g =  509 cm3)   netto i vatten   3075 g
+  h=175: total   4758 g  (stålkulor  3553 g, epoxi  535 g =  465 cm3)   netto i vatten   3368 g
+
+Mål -> nödvändig ballasthöjd:
+  1000 g -> h≈0 mm: stålkulor ≈ 0 g, epoxi ≈ 918 cm3 ≈ 1056 g, (beräknat 1725 g)
+  1500 g -> h≈0 mm: stålkulor ≈ 0 g, epoxi ≈ 918 cm3 ≈ 1056 g, (beräknat 1725 g)
+  1800 g -> h≈16 mm: stålkulor ≈ 96 g, epoxi ≈ 906 cm3 ≈ 1042 g, (beräknat 1807 g)
+  2000 g -> h≈31 mm: stålkulor ≈ 426 g, epoxi ≈ 864 cm3 ≈ 993 g, (beräknat 2089 g)
+
+Utan stålkulor (bara epoxi): 1725 g -> flyter (+335 g netto)
+
+=== Scenarier ===
+A: bara epoxi                              total  1725 g | kulor    0 g | epoxi  918 cm3 (1056 g) | skum    0 cm3 | netto i vatten  +335 g | tyngdpunkt ≈ 107 mm över sensorytan (mitt = 110)
+B: kulor h=40 + epoxi                      total  2193 g | kulor  549 g | epoxi  848 cm3 ( 975 g) | skum    0 cm3 | netto i vatten  +803 g | tyngdpunkt ≈  89 mm över sensorytan (mitt = 110)
+C: kulor h=40 + 60% skumfyllnad ovan       total  1799 g | kulor  549 g | epoxi  493 cm3 ( 567 g) | skum  355 cm3 | netto i vatten  +409 g | tyngdpunkt ≈  86 mm över sensorytan (mitt = 110)
+D: kulor h=60 + 70% skumfyllnad ovan       total  2209 g | kulor 1018 g | epoxi  442 cm3 ( 508 g) | skum  347 cm3 | netto i vatten  +819 g | tyngdpunkt ≈  78 mm över sensorytan (mitt = 110)
+E: kulor h=30 + 70% skumfyllnad ovan       total  1486 g | kulor  304 g | epoxi  430 cm3 ( 494 g) | skum  450 cm3 | netto i vatten   +96 g | tyngdpunkt ≈  93 mm över sensorytan (mitt = 110)
+G: kulor h=40 + lättviktsepoxi (glasbubblor 0,65) i kroppen total  1898 g | kulor  549 g | epoxi  256 cm3 ( 295 g) | skum  592 cm3 | netto i vatten  +508 g | tyngdpunkt ≈  87 mm över sensorytan (mitt = 110)
+H: kulor h=30 + lättviktsepoxi (0,65) i kroppen total  1663 g | kulor  304 g | epoxi  237 cm3 ( 273 g) | skum  642 cm3 | netto i vatten  +273 g | tyngdpunkt ≈  93 mm över sensorytan (mitt = 110)
+F: kulor h=50 + 90% skumfyllnad ovan       total  1864 g | kulor  796 g | epoxi  330 cm3 ( 379 g) | skum  487 cm3 | netto i vatten  +474 g | tyngdpunkt ≈  78 mm över sensorytan (mitt = 110)
+V_void_ann_total=904, vol(≤40)=124, vol(≤60)=221, vol(body top)=716

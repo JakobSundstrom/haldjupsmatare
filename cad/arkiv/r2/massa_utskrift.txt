@@ -1,0 +1,19 @@
+PETG: topp 98 cm3 -> 94 g | kropp 178 cm3 -> 226 g | botten 103 cm3 -> 111 g
+TPU:  stötring 109 cm3 -> 105 g (x2) | skidfot 7.0 cm3 -> 8.4 g (x3)
+Stål: 3 stänger Ø8x135 161 g, M6x200 stång 42 g, plåt Ø70x5 138 g (17.5 cm3), mutter/ögonmutter/brickor 24 g -> 365 g
+Elektronik/kabel/skruv ≈ 176 g
+Hålrum totalt (att gjuta) ≈ 1039 cm3 (varav kropp Z 59–170: 610, topp Z>170: 207, botten Z<59: 222)
+  tvärsnittsarea hålrum i kroppen ≈ 54.4 cm2 -> 150 ml ≈ 28 mm lagerhöjd
+Inlagda delar i hålrummet: US 11, tryckgivare 27, stång+mutter 7, platta 18, kabel 3 => 65 cm3
+Harts (gjutharts, 1.15 g/cm3): 974 cm3 ≈ 1121 g -> 6.5 hällningar à 150 ml
+Kapslingens yttre volym 1334 cm3; + stänger 15 + fötter 23 + stötringar 218 + bossar 3 + öga 3 => undanträngd vattenvolym 1596 cm3 = 1596 g flytkraft
+Flytcentrum (Z över sensorytan) ≈ 108 mm
+
+=== Scenarier (alla: ingen bly) ===
+A: bara gjutharts överallt (1,15 g/cm3)                        total  2328 g | netto i vatten  +732 g | tyngdpunkt Z=  91 (flytcentrum 108) | fyllnad 1121 g
+B: lättviktsharts (0,65) i kroppen, harts i topp/botten        total  2042 g | netto i vatten  +446 g | tyngdpunkt Z=  88 (flytcentrum 108) | fyllnad  835 g
+C: lättviktsharts i kropp + topp, harts i botten               total  1945 g | netto i vatten  +349 g | tyngdpunkt Z=  83 (flytcentrum 108) | fyllnad  738 g
+D: lättviktsharts i kropp + topp, botten med stålkulor 150 g   total  2095 g | netto i vatten  +499 g | tyngdpunkt Z=  78 (flytcentrum 108) | fyllnad  738 g
+E: som A men +300 g stålkulor i botten (sämre: svårt att få in) total  2628 g | netto i vatten +1032 g | tyngdpunkt Z=  83 (flytcentrum 108) | fyllnad 1121 g
+
+Kroppens hårda fyllnad (Z 59–170): 572 cm3; per hällning à 150 ml: 3.8 st i kroppen

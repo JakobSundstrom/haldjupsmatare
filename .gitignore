@@ -1,0 +1,12 @@
+# Caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv-cq/
+venv/
+.env
+.env.*
+node_modules/
+.DS_Store
+*.gcode
+*.zip
